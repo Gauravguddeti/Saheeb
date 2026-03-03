@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Vector store (large binary — rebuild with build_vectorstore.py)
+data/vectorstore/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+dSMsj0iBpjL-1772387860465/.next/
+dSMsj0iBpjL-1772387860465/node_modules/
+
+# MCP config contains API keys — do not commit
+.vscode/mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DB
+*.db
+*.sqlite3
